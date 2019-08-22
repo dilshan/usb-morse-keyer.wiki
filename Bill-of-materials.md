@@ -24,4 +24,5 @@ All the resistors in this BOM are in 0805 packages with the tolerance of ±5%.
 | R21                             | 4.7KΩ       | 1        |                                                  |
 | RV1                             | B20KΩ       | 1        | ALPHA RD901F Potentiometer (_RD901F-40-15R1-B20K_) |
 | RV2                             | 20KΩ        | 1        | ACP CA9 Trim potentiometer                       |
-
+| FB1, FB2, FB3, FB4, FB5, FB6    | Ferrite bead (Small) | 6        | Panasonic EXCELSV35S or equivalent               |
+| D4, D5                          | SMAJ6.0CA            | 2        |                                                  |
