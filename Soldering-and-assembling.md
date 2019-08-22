@@ -6,3 +6,4 @@ Following tools are necessary to assemble the USB Morse keyer PCB:
 - A couple of tweezers
 - Bench magnifying glass or microscope
 - Nipper or cutting tool
+
