@@ -22,6 +22,6 @@ All the resistors in this BOM are in 0805 packages with the tolerance of ±5%.
 | R11                             | 2.2KΩ       | 1        |                                                  |
 | R18                             | 560Ω        | 1        |                                                  |
 | R21                             | 4.7KΩ       | 1        |                                                  |
-| RV1                             | B20KΩ       | 1        | ALPHA RD901F Potentiometer (RD901F-40-15R1-B20K) |
+| RV1                             | B20KΩ       | 1        | ALPHA RD901F Potentiometer (_RD901F-40-15R1-B20K_) |
 | RV2                             | 20KΩ        | 1        | ACP CA9 Trim potentiometer                       |
 
