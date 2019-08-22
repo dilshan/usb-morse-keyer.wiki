@@ -40,6 +40,7 @@ All the resistors in this BOM are in 0805 packages with the tolerance of ±5%.
 | SW1                             | EC11 incremental rotary encoder with switch | 1        |                                                  |
 | SW2, SW3                        | 12mm × 12mm tactile switch                  | 2        |                                                  |
 | SW4                             | 6mm × 6mm tactile switch                    | 1        |                                                  |
+| SK1                             | 28-pin 2.54mm IC socket                     | 1        |                                                  |
 
 ## ICs and transistors
 
