@@ -1,6 +1,6 @@
 ## Prerequisite
 
-- [MPLAB XC8 compiler](https://www.microchip.com/mplab/compilers)
+- [_MPLAB XC8 compiler_](https://www.microchip.com/mplab/compilers)
 - [MPLAB X IDE](https://www.microchip.com/mplab/mplab-x-ide)
 - [Microchip PICkit 3 or newer version](https://www.microchip.com/Developmenttools/ProductDetails/PG164130)
 
