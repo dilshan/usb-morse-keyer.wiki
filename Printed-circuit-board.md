@@ -15,4 +15,8 @@ The parameters which I used to manufacture the PCB is in the below table:
 
 3D rendered model of the PCB (top side):
 
+[[images/morse-keyer-pcb-cad-top.jpg]]
+
 3D rendered model of the PCB (bottom side):
+
+[[images/morse-keyer-pcb-cad-bottom.jpg]]
