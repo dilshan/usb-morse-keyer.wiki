@@ -41,7 +41,7 @@ All the resistors in this BOM are in 0805 packages with the tolerance of ±5%.
 | SW2, SW3                        | 12mm × 12mm tactile switch                  | 2        |                                                  |
 | SW4                             | 6mm × 6mm tactile switch                    | 1        |                                                  |
 | SK1                             | 28-pin 2.54mm IC socket                     | 1        |                                                  |
-| LCD1                            | HD44780 based 16 × 2 Character LCD with backlight | 1        |                                                  | https://www.adafruit.com/product/1447
+| LCD1                            | HD44780 based 16 × 2 Character LCD with backlight | 1        | https://www.adafruit.com/product/1447                                                 | 
 
 ## ICs and transistors
 
