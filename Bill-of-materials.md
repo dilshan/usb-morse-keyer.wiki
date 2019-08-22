@@ -40,3 +40,18 @@ All the resistors in this BOM are in 0805 packages with the tolerance of ±5%.
 | SW1                             | EC11 incremental rotary encoder with switch | 1        |                                                  |
 | SW2, SW3                        | 12mm × 12mm tactile switch                  | 2        |                                                  |
 | SW4                             | 6mm × 6mm tactile switch                    | 1        |                                                  |
+
+## ICs and transistors
+
+This section contains a list of ICs and transistors used in the USB morse keyer unit. Most of the transistors (_Q1 - Q4_) in this list can replace with substitute components available in the market.
+
+| Designator | Component   | Quantity | Description                                    | Product page / Datasheet                                                |
+|------------|-------------|----------|------------------------------------------------|-------------------------------------------------------------------------|
+| Q1, Q2, Q3 | S8050 / J3Y | 3        | Silicon epitaxial planar transistor            | https://www.alldatasheet.com/datasheet-pdf/pdf/950343/HDSEMI/S8050.html |
+| Q4         | BCP56       | 1        | NPN medium power transistor                    | https://www.onsemi.com/pub/Collateral/BCP56T1-D.PDF                     |
+| U1         | PIC16F886   | 1        | 28-Pin flash-based, 8-bit CMOS microcontroller | http://ww1.microchip.com/downloads/en/DeviceDoc/40001291H.pdf           |
+| U2         | LM324       | 1        | Single supply quad operational amplifier       | https://www.onsemi.com/pub/Collateral/LM324-D.PDF                       |
+| U3         | CH340G      | 1        | USB to serial converter                        | http://www.wch.cn/products/CH340.html                                   |
+| U4         | L78M05      | 1        | Precision 500 mA 5V regulator                  | https://www.st.com/resource/en/datasheet/l78m.pdf                       |
+| U5         | TDA7052A    | 1        | 1 W BTL mono audio amplifier                   | https://www.nxp.com/docs/en/data-sheet/TDA7052A_AT.pdf                  |
+
