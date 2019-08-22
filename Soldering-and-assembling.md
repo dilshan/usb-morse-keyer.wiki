@@ -17,7 +17,8 @@ While assembling through-hole components make sure to follow the following order
 4. Solder **Y1** - _crystal_. For better results place some _Mylar pad_ or similar insulator in between the crystal and circuit board.
 5. Install **J5**, **J7**, and **J9** headers.
 6. Install **SW1**, **SW2**, **SW3**, and **RV1**.
-7. Solder **J1**, **J2**, **J3**, **J4**, **J6**, and **J8** sockets.
-8. Solder all the remaining components into the board.
-9. [Flash](https://github.com/dilshan/usb-morse-keyer/wiki/Building-and-flash-firmware) _PIC16F886_ MCU and install it into **SK1** IC socket.
-10. Install **LCD1** into **J5**.
+7. Solder **J1**, **J3**, and **J8** sockets.
+8. Solder all the remaining components into the board except **J2**, **J4**, and **J6**.
+10. Solder **J2**, **J4** and **J6**.
+11. [Flash](https://github.com/dilshan/usb-morse-keyer/wiki/Building-and-flash-firmware) _PIC16F886_ MCU and install it into **SK1** IC socket.
+12. Install **LCD1** into **J5**.
