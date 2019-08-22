@@ -6,7 +6,7 @@
 
 ## Compiling firmware
 
-**Compiling firmware is an optional step.** This step is necessary only if the provided source code is modified or updated. If you plan to use compiled binary file which is available in the [release section](https://github.com/dilshan/usb-morse-keyer/releases) of this project site, then this step is **not needed** to perform.
+**Compiling firmware is an optional step.** This step is necessary only if the provided source code is modified or updated. If you plan to use compiled binary file which is available in the [release section](https://github.com/dilshan/usb-morse-keyer/releases) of this project site, then this "compilation" step is **not needed** to perform.
 
 The firmware of PIC16F886 is developed using free version _MPLAB XC8_ compiler. This compiler is available to download at [Microchip MPLAB homepage](https://www.microchip.com/mplab/compilers). 
 
