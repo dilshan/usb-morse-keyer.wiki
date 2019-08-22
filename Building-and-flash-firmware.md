@@ -1,4 +1,4 @@
-## Prerequisite
+## Prerequisites
 
 - [_MPLAB XC8 compiler_](https://www.microchip.com/mplab/compilers)
 - [MPLAB X IDE](https://www.microchip.com/mplab/mplab-x-ide)
