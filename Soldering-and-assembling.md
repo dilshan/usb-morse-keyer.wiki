@@ -7,7 +7,7 @@ Following tools are necessary to assemble the USB Morse keyer PCB:
 - Bench magnifying glass or microscope
 - Nipper or cutting tool
 
-During soldering try to solder small SMD components first. During the prototype construction, I solder all SMD capacitors and resistors in the first round. After that solder **U2** (LM324), **U5** (TDA7052A), **U3** (CH340G) and **U4** (L78M05) ICs on order. In next step solder all the transistors. 
+During soldering try to solder small SMD components first. During the prototype construction, I solder all SMD capacitors and resistors in the first round. After that, solder **U2** (LM324), **U5** (TDA7052A), **U3** (CH340G), and **U4** (L78M05) ICs on order. In next step solder all the transistors. 
 
 While assembling through-hole components make sure to follow the following order to avoid any hassles. 
 
