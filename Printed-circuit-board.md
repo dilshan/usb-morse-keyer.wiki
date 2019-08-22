@@ -11,7 +11,7 @@ The parameters which I used to manufacture the PCB is in the below table:
 | Thickness of PCB | 1.6mm            |
 | Copper weight    | 1 oz             |
 | Surface finish   | HASL lead-free   |
-| PCB solder mask  | Green            |
+| PCB solder mask  | Blue             |
 
 3D rendered model of the PCB (top side):
 
