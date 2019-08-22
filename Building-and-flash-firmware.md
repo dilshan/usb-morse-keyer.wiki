@@ -22,6 +22,6 @@ The most straightforward way to transfer the firmware is attached PIC16F886 MCU 
 
 Above illustrated assembly needs to drive with +5V power source. The most suggested power source is USB +5V output from PC or through mobile phone charging adapter. 
 
-IPE appears with an uncomplicated UI, and the programming process is [straightforward](https://www.youtube.com/watch?v=GLjbOkDdG6w). For more details refer to the [IPE documentation](https://www.microchip.com/mplab/mplab-integrated-programming-environment).
+IPE appears with an uncomplicated UI, and the [programming process is straightforward](https://www.youtube.com/watch?v=GLjbOkDdG6w). For more details refer to the [IPE documentation](https://www.microchip.com/mplab/mplab-integrated-programming-environment).
 
 
