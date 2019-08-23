@@ -13,3 +13,11 @@ This section of the documentation describes a few common interfacing options pos
 3. **PTT-OC-OUT** : Open collector output terminal. This pin is directly compatible with a wide range of PTT interfaces. This terminal is also accessible through  J6 jack socket.
 4. **PTT-OUT** : PTT control output from the PIC16F886 MCU. This terminal is provided to interface with external PTT control logic circuits and it provides 5V logic level output. 
 5. **GND** : Ground.
+
+# Electromechanical relay interface
+
+This interface circuit is suitable for control of high voltage systems. Also, this method provides complete isolation between the transmitting apparatus and auto keyer.  
+
+[[images/usb-auto-morse-keyer-relay.svg]]
+
+For K1 use high profile 12V relay. 
