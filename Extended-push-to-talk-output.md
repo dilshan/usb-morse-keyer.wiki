@@ -29,3 +29,11 @@ This option is suitable to drive electronically controlled PTT circuits. Compare
 [[images/usb-auto-morse-keyer-opto.svg]]
 
 Due low power requirement this interface can drive using +5V terminal. The value of _R1_ is depended with specifications of the optoisolator (_U1_).
+
+# Logic output interface
+
+The main objective of this interface option is to provide TTL compatible 5V logic output to drive an external logic circuit(s). This output can directly use with compatible systems such as with Arduino. 
+
+[[images/usb-auto-morse-keyer-buffersvg.svg]]
+
+This terminal is not designed to drive high current loads. To archive maximum reliability it's recommended to couple this terminal to external circuitry through a logic buffer.  
