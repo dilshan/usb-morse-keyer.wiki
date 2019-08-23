@@ -8,4 +8,8 @@ This section describes the functionality of all the switches, jumpers and connec
 
 [[images/keyer-input.svg]]
 
-If this unit is intended to use with straight key connect it's two terminals to **COM** and **S**. For lambic paddles connect ground terminal to **COM**, _DIT_ terminal to **S** and _DAH_ to **T**. 
+If this unit is intended to use with straight key connect it's two terminals to **COM** and **S**. For lambic paddles connect ground terminal to **COM**, _DIT_ terminal to **S** and, _DAH_ to **T**. 
+
+To avoid interferences, use a shielded cable between the keyer and unit. 
+
+2. **J2** - _AF-OUT_ : Low power audio output. This output can be used with transceiver's _MIC-IN_ or _LINE-IN_. This terminal provides constant output amplitude with independent from (**RV1**) _VOLUME_ control.
