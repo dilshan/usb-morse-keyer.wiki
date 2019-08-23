@@ -3,3 +3,5 @@ This section describes the functionality of all the switches, jumpers and connec
 # Top-side of the PCB
 
 [[images/usb-auto-morse-keyer-top.svg]]
+
+1. **J1** - Attach either straight key or iambic paddle using 6.35mm TRS Jack as follows:
