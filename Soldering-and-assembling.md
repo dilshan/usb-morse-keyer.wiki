@@ -22,3 +22,13 @@ While assembling through-hole components make sure to follow the following order
 10. At last solder **J2**, **J4** and **J6** sockets.
 11. [Flash](https://github.com/dilshan/usb-morse-keyer/wiki/Building-and-flash-firmware) _PIC16F886_ MCU and plug it into **SK1** IC socket.
 12. Connect **LCD1** into **J5**.
+
+Final views of the assembled board should look similar to this:
+
+The top side of the PCB:
+
+[[images/morse-keyer-board-top-view.jpg]]
+
+The bottom side of the PCB:
+
+[[images/morse-keyer-board-bottom-view.jpg]]
