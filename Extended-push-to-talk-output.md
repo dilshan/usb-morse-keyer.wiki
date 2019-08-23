@@ -4,4 +4,6 @@ _Extended push-to-talk_ output can use to get multiple PTT interfacing options f
 
 This section of the documentation describes a few common interfacing options possible with this terminal. 
 
+# Header pinouts
+
 [[images/usb-auto-morse-keyer-ptt-out.svg]]
