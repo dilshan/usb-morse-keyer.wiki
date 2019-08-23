@@ -11,4 +11,5 @@ This section of the documentation describes a few common interfacing options pos
 1. **+12V** : DC output terminal. The output voltage of this pin is _related to supply voltage_. 
 2. **+5V** : Regulated +5V DC output. With the provided PCB layout, the maximum allowed load for this pin is less than 200mA.
 3. **PTT-OC-OUT** : Open collector output terminal. This pin is directly compatible with a wide range of PTT interfaces. This terminal is also accessible through  J6 jack socket.
-4. 
+4. **PTT-OUT** : PTT control output from the PIC16F886 MCU. This terminal is provided to interface with external PTT control logic circuits and it provides 5V logic level output. 
+5. **GND** : Ground.
