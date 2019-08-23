@@ -33,3 +33,8 @@ To avoid interferences, use a shielded cable between the keyer and unit.
 11. **D1** - _OUTPUT_ : Morse code output indicator.
 
 12. **D2** - _PTT_ : push-to-talk status indicator.
+
+# Bottom-side of the PCB
+
+[[images/usb-auto-morse-keyer-bottom.svg]]
+
