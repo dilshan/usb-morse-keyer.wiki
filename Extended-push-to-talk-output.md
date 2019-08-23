@@ -20,4 +20,12 @@ This interface circuit is suitable for control of high voltage systems. Also, th
 
 [[images/usb-auto-morse-keyer-relay.svg]]
 
-For K1 use high profile 12V relay. 
+For _K1_, use high profile 12V relay.
+
+# Optical interface
+
+This option is suitable to drive electronically controlled PTT circuits. Compare with the relay-based approach this method provides much more reliable, noise-free output and also ensure strong isolation between each system. 
+
+[[images/usb-auto-morse-keyer-opto.svg]]
+
+Due low power requirement this interface can drive using +5V terminal. The value of _R1_ is depended with specifications of the optoisolator (_U1_).
