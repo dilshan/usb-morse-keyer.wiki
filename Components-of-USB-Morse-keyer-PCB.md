@@ -17,3 +17,8 @@ To avoid interferences, use a shielded cable between the keyer and unit.
 3. **J3** - _USB_ : Use this socket to connect auto keyer with PC / host terminal. 
 
 4. **J4** - _SPK-OUT_ : Use this socket to attach external speaker into auto keyer.
+
+5. **J6** - _PTT-CON_ : Push-to-talk control output. Open collector output to control PTT relay or logic circuit.
+
+6. **J8** - _DC-IN_ : Power supply input. Provide 7V to 16V regulated DC voltage. The most recommended working voltage is 9V.
+
