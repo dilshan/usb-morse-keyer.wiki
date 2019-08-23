@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="44.375893mm"
+   height="22.886477mm"
+   viewBox="0 0 44.375893 22.886477"
+   version="1.1"
+   id="svg4098"
+   inkscape:version="0.92.4 (f8dce91, 2019-08-02)"
+   sodipodi:docname="usb-auto-morse-keyer-buffersvg.svg">
+  <defs
+     id="defs4092" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="3.959798"
+     inkscape:cx="60.05787"
+     inkscape:cy="-3.7232994"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1853"
+     inkscape:window-height="1025"
+     inkscape:window-x="67"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata4095">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-120.68705,-100.34843)">
+    <g
+       transform="matrix(0.00254,0,0,0.00254,-106.56566,38.017913)"
+       id="g3990">
+      <g
+         id="g3004"
+         style="fill:#008400;fill-opacity:0;stroke:#008400;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+        <g
+           id="g2904" />
+        <g
+           id="g2906"
+           style="fill:#840000;fill-opacity:0;stroke:#840000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+        <g
+           id="g2908"
+           style="fill:#ffffc2;fill-opacity:0;stroke:#ffffc2;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+        <g
+           id="g2912"
+           style="fill:#ffffc2;fill-opacity:0.6;stroke:#ffffc2;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+          <rect
+             id="rect2910"
+             rx="0"
+             height="4000"
+             width="2000"
+             y="26500"
+             x="91500" />
+        </g>
+        <g
+           id="g2914"
+           style="fill:#840000;fill-opacity:0.6;stroke:#840000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+        <g
+           id="g2918"
+           style="fill:#840000;fill-opacity:0;stroke:#840000;stroke-width:100;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+          <rect
+             id="rect2916"
+             rx="0"
+             height="4000"
+             width="2000"
+             y="26500"
+             x="91500" />
+        </g>
+        <g
+           id="g2972"
+           style="fill:#840000;fill-opacity:0;stroke:#840000;stroke-width:60;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+          <rect
+             id="rect2920"
+             rx="0"
+             height="100"
+             width="500"
+             y="29950"
+             x="91500" />
+          <rect
+             id="rect2922"
+             rx="0"
+             height="100"
+             width="500"
+             y="28950"
+             x="91500" />
+          <rect
+             id="rect2924"
+             rx="0"
+             height="100"
+             width="500"
+             y="27950"
+             x="91500" />
+          <rect
+             id="rect2926"
+             rx="0"
+             height="100"
+             width="500"
+             y="26950"
+             x="91500" />
+          <rect
+             id="rect2928"
+             rx="0"
+             height="100"
+             width="500"
+             y="29950"
+             x="93000" />
+          <rect
+             id="rect2930"
+             rx="0"
+             height="100"
+             width="500"
+             y="28950"
+             x="93000" />
+          <rect
+             id="rect2932"
+             rx="0"
+             height="100"
+             width="500"
+             y="27950"
+             x="93000" />
+          <rect
+             id="rect2934"
+             rx="0"
+             height="100"
+             width="500"
+             y="26950"
+             x="93000" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2936"
+             d="M 91500,27000 H 90000" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2938"
+             d="m 90890,26870 h -290" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2940"
+             d="m 90750,26870 v -500 l -50,70 -50,50 -50,20" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2942"
+             d="m 93500,27000 h 1500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2944"
+             d="m 94100,26420 30,-20 40,-30 h 120 l 50,30 20,20 30,50 v 40 l -30,80 -280,280 h 310" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2946"
+             d="M 91500,28000 H 90000" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2948"
+             d="m 90580,27370 h 310 l -170,190 h 70 l 50,30 20,20 30,50 v 120 l -30,40 -20,30 -50,20 h -140 l -50,-20 -20,-30" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2950"
+             d="m 93500,28000 h 1500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2952"
+             d="m 94340,27540 v 330" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2954"
+             d="m 94220,27350 -120,350 h 310" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2956"
+             d="M 91500,29000 H 90000" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2958"
+             d="m 90860,28370 h -230 l -30,240 30,-20 40,-30 h 120 l 50,30 20,20 30,50 v 120 l -30,40 -20,30 -50,20 h -120 l -40,-20 -30,-30" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2960"
+             d="m 93500,29000 h 1500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2962"
+             d="m 94340,28370 h -90 l -50,30 -30,20 -40,70 -30,100 v 190 l 30,40 20,30 50,20 h 90 l 50,-20 20,-30 30,-40 v -120 l -30,-50 -20,-20 -50,-30 h -90 l -50,30 -20,20 -30,50" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2964"
+             d="M 91500,30000 H 90000" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2966"
+             d="m 90580,29370 h 330 l -210,500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2968"
+             d="m 93500,30000 h 1500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2970"
+             d="m 94200,29590 -50,-30 -20,-20 -30,-50 v -20 l 30,-50 20,-20 50,-30 h 90 l 50,30 20,20 30,50 v 20 l -30,50 -20,20 -50,30 h -90 l -50,20 -20,20 -30,50 v 100 l 30,40 20,30 50,20 h 90 l 50,-20 20,-30 30,-40 v -100 l -30,-50 -20,-20 -50,-20" />
+        </g>
+        <g
+           id="g3002"
+           style="fill:#008484;fill-opacity:0;stroke:#008484;stroke-width:60;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+          <path
+             inkscape:connector-curvature="0"
+             id="path2974"
+             d="m 92330,24570 v 360 l -30,70 -40,50 -70,20 h -50" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2976"
+             d="m 92520,24570 h 330 l -210,500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2978"
+             d="m 91020,25980 v -500 h 190 l 50,30 20,20 20,50 v 70 l -20,50 -20,20 -50,20 h -190" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2980"
+             d="m 91450,25480 h 280" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2982"
+             d="m 91590,25980 v -500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2984"
+             d="m 91830,25480 h 280" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2986"
+             d="m 91970,25980 v -500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2988"
+             d="m 92280,25790 h 380" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2990"
+             d="m 92900,25720 h 170" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2992"
+             d="m 93140,25980 h -240 v -500 h 240" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2994"
+             d="m 93300,25480 340,500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2996"
+             d="m 93640,25480 -340,500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path2998"
+             d="m 93760,25480 h 280" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3000"
+             d="m 93900,25980 v -500" />
+        </g>
+      </g>
+      <g
+         id="g3046"
+         style="fill:#008484;fill-opacity:0;stroke:#008484;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+        <g
+           id="g3006" />
+        <g
+           id="g3008"
+           style="fill:#840000;fill-opacity:0;stroke:#840000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+        <g
+           id="g3010"
+           style="fill:#ffffc2;fill-opacity:0;stroke:#ffffc2;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+        <g
+           id="g3014"
+           style="fill:#ffffc2;fill-opacity:0.6;stroke:#ffffc2;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+          <path
+             inkscape:connector-curvature="0"
+             id="path3012"
+             d="m 99000,30500 v 3000 l 3000,-1500 z"
+             style="fill:#ffffc2;fill-opacity:0.6;fill-rule:evenodd;stroke:#ffffc2;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+        </g>
+        <g
+           id="g3016"
+           style="fill:#840000;fill-opacity:0.6;stroke:#840000;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+        <g
+           id="g3020"
+           style="fill:#840000;fill-opacity:0;stroke:#840000;stroke-width:100;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+          <path
+             inkscape:connector-curvature="0"
+             id="path3018"
+             d="m 99000,30500 v 3000 l 3000,-1500 z"
+             style="fill:none;fill-opacity:0;stroke:#840000;stroke-width:100;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1" />
+        </g>
+        <g
+           id="g3032"
+           style="fill:#840000;fill-opacity:0;stroke:#840000;stroke-width:60;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+          <path
+             inkscape:connector-curvature="0"
+             id="path3022"
+             d="M 99000,32000 H 97500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3024"
+             d="m 98390,31870 h -290" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3026"
+             d="m 98250,31870 v -500 l -50,70 -50,50 -50,20" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3028"
+             d="m 102000,32000 h 1500" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3030"
+             d="m 102600,31420 30,-20 40,-30 h 120 l 50,30 20,20 30,50 v 40 l -30,80 -280,280 h 310" />
+        </g>
+        <g
+           id="g3044"
+           style="fill:#008484;fill-opacity:0;stroke:#008484;stroke-width:60;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+          <path
+             inkscape:connector-curvature="0"
+             id="path3034"
+             d="m 99900,29740 v 410 l 20,40 30,30 50,20 h 90 l 50,-20 20,-30 30,-40 v -410" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3036"
+             d="m 100690,30240 h -290" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3038"
+             d="m 100540,30240 v -500 l -40,70 -50,50 -50,20" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3040"
+             d="m 100880,30100 h 230" />
+          <path
+             inkscape:connector-curvature="0"
+             id="path3042"
+             d="m 100830,30240 170,-500 160,500" />
+        </g>
+      </g>
+      <g
+         id="g3058"
+         style="fill:#008400;fill-opacity:0;stroke:#008400;stroke-width:60;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3048"
+           d="M 97500,32000 H 89500" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3050"
+           d="M 89500,32000 V 30000" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3052"
+           d="m 89500,30000 h 500" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3054"
+           d="m 105000,32000 h -1500" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3056"
+           d="M 105000,27000 H 95000" />
+      </g>
+      <g
+         id="g3084"
+         style="fill:#0000c2;fill-opacity:0;stroke:#0000c2;stroke-width:60;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1">
+        <path
+           inkscape:connector-curvature="0"
+           id="path3060"
+           d="m 103640,29870 v -500 h 190 l 50,30 30,20 20,50 v 70 l -20,50 -30,20 -50,20 h -190" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3062"
+           d="m 104070,29370 h 290" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3064"
+           d="m 104220,29870 v -500" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3066"
+           d="m 104450,29370 h 290" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3068"
+           d="m 104600,29870 v -500" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3070"
+           d="m 105360,29870 -50,-20 -20,-50 v -430" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3072"
+           d="m 105620,29870 -50,-20 -20,-30 -20,-40 v -150 l 20,-40 20,-30 50,-20 h 70 l 50,20 20,30 30,40 v 150 l -30,40 -20,30 -50,20 h -70" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3074"
+           d="m 106220,29540 v 400 l -30,50 -20,20 -50,30 h -70 l -50,-30" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3076"
+           d="m 106220,29850 -50,20 h -100 l -40,-20 -30,-30 -20,-40 v -150 l 20,-40 30,-30 40,-20 h 100 l 50,20" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3078"
+           d="m 106450,29870 v -330" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3080"
+           d="m 106450,29370 -20,30 20,20 30,-20 -30,-30 v 50" />
+        <path
+           inkscape:connector-curvature="0"
+           id="path3082"
+           d="m 106910,29850 -50,20 h -100 l -40,-20 -30,-30 -20,-40 v -150 l 20,-40 30,-30 40,-20 h 100 l 50,20" />
+      </g>
+    </g>
+  </g>
+</svg>
