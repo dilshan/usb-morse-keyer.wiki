@@ -3,3 +3,5 @@ _Extended push-to-talk_ output can use to get multiple PTT interfacing options f
 [[images/morse-keyer-ptt-header.jpg]]
 
 This section of the documentation describes a few common interfacing options possible with this terminal. 
+
+[[images/usb-auto-morse-keyer-ptt-out.svg]]
