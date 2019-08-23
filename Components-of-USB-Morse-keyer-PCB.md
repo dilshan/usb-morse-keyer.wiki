@@ -24,4 +24,6 @@ To avoid interferences, use a shielded cable between the keyer and unit.
 
 7. **SW1** - _CONTROL/MODE_ : Rotary encoder for menu selections. In idle mode press this control to open the "system settings" menu.
 
-8. 
+8. **SW2** - _PTT_ : Manual override switch for push-to-talk. Use this switch to control push-to-talk output (**J6**) manually.
+
+9. **SW3** - _MEMORY_ : Function key for "memory manager" related operations. In idle mode press this button to open the "memory manager" menu.
