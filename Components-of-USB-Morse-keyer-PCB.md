@@ -27,3 +27,9 @@ To avoid interferences, use a shielded cable between the keyer and unit.
 8. **SW2** - _PTT_ : Manual override switch for push-to-talk. Use this switch to control push-to-talk output (**J6**) manually.
 
 9. **SW3** - _MEMORY_ : Function key for "memory manager" related operations. In idle mode press this button to open the "memory manager" menu.
+
+10. **RV1** - _VOLUME_ : Output volume control.
+
+11 **D1** - _OUTPUT_ : Morse code output indicator.
+
+12 **D2** - _PTT_ : push-to-talk status indicator.
