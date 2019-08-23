@@ -4,4 +4,6 @@ This section describes the functionality of all the switches, jumpers and connec
 
 [[images/usb-auto-morse-keyer-top.svg]]
 
-1. **J1** - Attach either straight key or iambic paddle using 6.35mm TRS Jack as follows:
+1. **J1** - _Keyer input_ : Attach either straight key or iambic paddle using 6.35mm TRS Jack as follows:
+
+[[images/keyer-input.svg]]
