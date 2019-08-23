@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="44.71954mm"
+   height="22.889584mm"
+   viewBox="0 0 44.71954 22.889584"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.4 (f8dce91, 2019-08-02)"
+   sodipodi:docname="usb-auto-morse-keyer-ptt-out.svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.979899"
+     inkscape:cx="172.77397"
+     inkscape:cy="109.21843"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1853"
+     inkscape:window-height="1025"
+     inkscape:window-x="67"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid815"
+       originx="-55.592195"
+       originy="-185.00834" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-55.592196,-89.102078)">
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0926623;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path819"
+       cx="81.359383"
+       cy="92.613556"
+       rx="0.61083806"
+       ry="0.61501414" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="92.429359"
+       y="93.971382"
+       id="text823"><tspan
+         sodipodi:role="line"
+         id="tspan821"
+         x="92.429359"
+         y="93.971382"
+         style="font-size:3.52777767px;stroke-width:0.26458332">GND</tspan></text>
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0926623;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path819-3"
+       cx="87.960869"
+       cy="92.613556"
+       rx="0.61083806"
+       ry="0.61501414" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0926623;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path819-6"
+       cx="81.372475"
+       cy="97.945511"
+       rx="0.61083806"
+       ry="0.61501414" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0926623;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path819-3-7"
+       cx="87.973961"
+       cy="97.945511"
+       rx="0.61083806"
+       ry="0.61501414" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0926623;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path819-5"
+       cx="81.385574"
+       cy="103.21066"
+       rx="0.61083806"
+       ry="0.61501414" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0926623;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path819-3-3"
+       cx="87.987061"
+       cy="103.21066"
+       rx="0.61083806"
+       ry="0.61501414" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0926623;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path819-6-5"
+       cx="81.398666"
+       cy="108.54262"
+       rx="0.61083806"
+       ry="0.61501414" />
+    <ellipse
+       style="opacity:1;fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.0926623;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="path819-3-7-6"
+       cx="88.000153"
+       cy="108.54262"
+       rx="0.61083806"
+       ry="0.61501414" />
+    <rect
+       style="opacity:1;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.40000001;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       id="rect882"
+       width="13.229161"
+       height="22.489584"
+       x="78.052086"
+       y="89.302078"
+       rx="0"
+       ry="5.0862632e-06" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 79.374999,90.625 h 3.96875 v 3.96875 h -3.96875 z"
+       id="path884"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="92.429359"
+       y="99.215797"
+       id="text823-2"><tspan
+         sodipodi:role="line"
+         id="tspan821-9"
+         x="92.429359"
+         y="99.215797"
+         style="font-size:3.52777767px;stroke-width:0.26458332">GND</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="92.287621"
+       y="104.57834"
+       id="text823-1"><tspan
+         sodipodi:role="line"
+         id="tspan821-2"
+         x="92.287621"
+         y="104.57834"
+         style="font-size:3.52777767px;stroke-width:0.26458332">N/A</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="92.287621"
+       y="109.82275"
+       id="text823-2-7"><tspan
+         sodipodi:role="line"
+         id="tspan821-9-0"
+         x="92.287621"
+         y="109.82275"
+         style="font-size:3.52777767px;stroke-width:0.26458332">N/A</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="66.868729"
+       y="93.876884"
+       id="text823-9"><tspan
+         sodipodi:role="line"
+         id="tspan821-3"
+         x="66.868729"
+         y="93.876884"
+         style="font-size:3.52777767px;stroke-width:0.26458332">+12V</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="69.183838"
+       y="99.121307"
+       id="text823-9-6"><tspan
+         sodipodi:role="line"
+         id="tspan821-3-0"
+         x="69.183838"
+         y="99.121307"
+         style="font-size:3.52777767px;stroke-width:0.26458332">+5V</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="55.245964"
+       y="104.50747"
+       id="text823-9-6-6"><tspan
+         sodipodi:role="line"
+         id="tspan821-3-0-2"
+         x="55.245964"
+         y="104.50747"
+         style="font-size:3.52777767px;stroke-width:0.26458332">PTT-OC-CON</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="61.718807"
+       y="109.79913"
+       id="text823-9-6-6-6"><tspan
+         sodipodi:role="line"
+         id="tspan821-3-0-2-1"
+         x="61.718807"
+         y="109.79913"
+         style="font-size:3.52777767px;stroke-width:0.26458332">PTT-OUT</tspan></text>
+  </g>
+</svg>
