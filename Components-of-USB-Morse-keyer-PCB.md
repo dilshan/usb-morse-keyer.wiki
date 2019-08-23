@@ -30,6 +30,6 @@ To avoid interferences, use a shielded cable between the keyer and unit.
 
 10. **RV1** - _VOLUME_ : Output volume control.
 
-11 **D1** - _OUTPUT_ : Morse code output indicator.
+11. **D1** - _OUTPUT_ : Morse code output indicator.
 
-12 **D2** - _PTT_ : push-to-talk status indicator.
+12. **D2** - _PTT_ : push-to-talk status indicator.
