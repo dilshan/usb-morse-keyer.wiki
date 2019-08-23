@@ -38,3 +38,10 @@ To avoid interferences, use a shielded cable between the keyer and unit.
 
 [[images/usb-auto-morse-keyer-bottom.svg]]
 
+1. **SW4** - _RESET_ : System reset button. 
+
+2. **RV2** - _LCD-INT_ : Contract control of LCD. 
+
+3. **J7** - _PTT-EXT_ : Extended push-to-talk output. This header can use to get multiple PTT interfacing options from the auto keyer. 
+
+4. **J9** - _SPK-8R_ : Internal speaker connector. Use this header to connect 8Ω - 2W speaker into the auto keyer. 
