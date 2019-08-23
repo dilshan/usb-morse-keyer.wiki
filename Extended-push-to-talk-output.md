@@ -7,3 +7,8 @@ This section of the documentation describes a few common interfacing options pos
 # Header pinouts
 
 [[images/usb-auto-morse-keyer-ptt-out.svg]]
+
+1. **+12V** : DC output terminal. The output voltage of this pin is _related to supply voltage_. 
+2. **+5V** : Regulated +5V DC output. With the provided PCB layout, the maximum allowed load for this pin is less than 200mA.
+3. **PTT-OC-OUT** : Open collector output terminal. This pin is directly compatible with a wide range of PTT interfaces. This terminal is also accessible through  J6 jack socket.
+4. 
