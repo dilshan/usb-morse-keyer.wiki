@@ -4,7 +4,7 @@ This section describes the functionality of all the switches, jumpers and connec
 
 [[images/usb-auto-morse-keyer-top.svg]]
 
-1. **J1** - _Keyer input_ : Attach either straight key or iambic paddle using 6.35mm TRS Jack as follows:
+1. **J1** - _KEY-IN_ : Attach either straight key or iambic paddle using 6.35mm TRS Jack as follows:
 
 [[images/keyer-input.svg]]
 
@@ -22,3 +22,6 @@ To avoid interferences, use a shielded cable between the keyer and unit.
 
 6. **J8** - _DC-IN_ : Power supply input. Provide 7V to 16V regulated DC voltage. The most recommended working voltage is 9V.
 
+7. **SW1** - _CONTROL/MODE_ : Rotary encoder for menu selections. In idle mode press this control to open the "system settings" menu.
+
+8. 
