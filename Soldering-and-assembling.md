@@ -14,7 +14,7 @@ While assembling through-hole components make sure to follow the following order
 1. Solder all the ferrite beads.
 2. Solder **SK1** - _28-pin IC socket_.
 3. Solder **RV2**, **SW4**, **D3**, **D4**, and **D5**.
-4. Solder **Y1** - _crystal_. For better results place some _Mylar pad_ or similar insulator in between the crystal and circuit board.
+4. Solder **Y1** - _crystal_. To void short-circuits place some _Mylar pad_ or similar insulator in between the crystal and circuit board.
 5. Install **J5**, **J7**, and **J9** headers.
 6. Install **SW1**, **SW2**, **SW3**, and **RV1**.
 7. Solder **J1**, **J3**, and **J8** sockets.
