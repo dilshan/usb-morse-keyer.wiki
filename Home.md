@@ -1,4 +1,4 @@
-[[images/usb-auto-morse-keyer.jpg]]
+[[images/usb-auto-morse-keyer2.jpg]]
 
 This document contains all the details of the USB Morse Keyer, which including assembly details, firmware uploading, compilation, and usage instructions.
 
