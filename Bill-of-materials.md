@@ -71,4 +71,4 @@ Following additional items are necessary to build and test this system.
 - Pair of button caps for _SW2_ and _SW3_
 
 - PC with Linux or Windows operating system
-- MPLAB PICKit3 or newer version
+- [Microchip PICKit3 or newer version](https://www.microchip.com/development-tools/reference-designs/microchip-pickit)
