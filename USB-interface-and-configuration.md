@@ -28,5 +28,11 @@ Before configuring the PC or host terminal, make sure auto keyer is configured f
 # Configuring Windows based systems
 
 1. Open Windows device manager and check CH340 device is available under the "Ports (COM & LPT)". [Update the CH340 device driver](http://www.wch.cn/download/ch341ser_zip.html) if the device is not properly installed.
+
+   [[images/ch340-serial-device-manager-windows.jpg]]
+
 2. Open PuTTY and select serial session.
+
+   [[images/ch340-serial-putty-windows.jpg]]
+
 3. Specify the "Serial line" and set "Speed" to 9600 and connect with the device.
