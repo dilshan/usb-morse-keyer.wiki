@@ -29,3 +29,11 @@ This option is used to specify the type of Morse keyer.
 # Morse speed
 
 Specify default Morse speed. Once configured, this value is used by the system to capture the Morse inputs and also to release output. Three-speed options are available with current firmware, such as 5 WPM, 10 WPM, and 15 WPM.
+
+# Speaker out
+
+Use this option to activate or deactivate AF output from auto keyer. 
+
+# Send in loop
+
+This option is used when sending Morse code using a memory manager. If this option is activated, the memory manager transmits Morse code in a continues loop, otherwise, it sends a pre-recorded message only once.
