@@ -5,6 +5,7 @@ Before configuring the PC or host terminal, make sure auto keyer is configured f
 # Configuring Debian Linux based systems
 
 1. Issue `lsusb` command and check "_HL-340 USB-Serial adapter_" is available. If this entry is not available and auto keyer is properly attached, then make sure that the Linux kernel is configured with `CONFIG_USB_SERIAL_CH341` option.
+   [[images/usb-auto-morse-keyer-linux-lsusb.jpg]]
 2. Issue `dmesg | grep tty` and check for TTY entry associated with CH340 driver. 
 3. Open minicom and "Serial port setup" option.
 4. Now configure minicom with following parameters:
