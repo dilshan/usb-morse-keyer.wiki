@@ -57,3 +57,18 @@ This section contains a list of ICs and transistors used in the USB morse keyer 
 | U4         | L78M05      | 1        | Precision 500 mA 5V regulator                  | https://www.st.com/resource/en/datasheet/l78m.pdf                       |
 | U5         | TDA7052A    | 1        | 1 W BTL mono audio amplifier                   | https://www.nxp.com/docs/en/data-sheet/TDA7052A_AT.pdf                  |
 
+# Additional components
+
+Following additional items are necessary to build and test this system.
+
+- 9V or 12V 500mA DC power supply
+- 8Ω 2W full-range speaker
+- Straight key or Iambic paddle key
+- 1.5m USB AB cable
+- 3.25mm jack 
+- 6.35mm TRS jack
+- 5.5mm × 2.1mm DC jack
+- Pair of button caps for _SW2_ and _SW3_
+
+- PC with Linux or Windows operating system
+- MPLAB PICKit3 or newer version
