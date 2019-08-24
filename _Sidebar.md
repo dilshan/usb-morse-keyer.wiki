@@ -6,7 +6,7 @@
 * [Extended push to talk output](https://github.com/dilshan/usb-morse-keyer/wiki/Extended-push-to-talk-output)
 * [USB Morse keyer main menu](https://github.com/dilshan/usb-morse-keyer/wiki/USB-Morse-keyer-main-menu)
 * [Memory manager](https://github.com/dilshan/usb-morse-keyer/wiki/Memory-manager)
-* [USB interface and configuration](https://github.com/dilshan/usb-morse-keyer/wiki/USB-interface-and-configuration)
+* [Host configuration](https://github.com/dilshan/usb-morse-keyer/wiki/USB-interface-and-configuration)
 * [_Schematic_](https://github.com/dilshan/usb-morse-keyer/blob/master/design/schematic.pdf)
 * [_Issue tracker_](https://github.com/dilshan/usb-morse-keyer/issues)
 * [License](https://github.com/dilshan/usb-morse-keyer/wiki/License)
