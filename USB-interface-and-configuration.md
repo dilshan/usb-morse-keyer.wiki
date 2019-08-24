@@ -1,0 +1,1 @@
+USB auto keyer is intended to work in two different input modes. In standalone mode, auto keyer gets inputs from attached Morse key. In "host terminal" mode it captures inputs from a USB port. This section of the documentation describes how to configure the host terminal to work with USB auto keyer.
