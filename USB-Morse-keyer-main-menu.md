@@ -16,7 +16,12 @@ To close the "settings menu" navigate to "_Exit_" sub-option and press the "_CON
 
 In this option, the user can specify the default input method of the auto keyer. There are two input modes are available for auto keyer:
 
-* Keyer: Input is captured from Morse keyer attached to J1 socket. 
-* Host terminal: Input is captured from the USB port.
+* _Keyer_: Input is captured from Morse keyer attached to J1 socket. 
+* _Host terminal_: Input is captured from the USB port.
 
+# Keyer type
 
+This option is used to specify the type of Morse keyer.
+
+* _Morse key_: Use this option if a straight key is attached to the J1 socket.
+* _Morse paddle_: Use this option if iambic paddle key is used as input keyer. 
