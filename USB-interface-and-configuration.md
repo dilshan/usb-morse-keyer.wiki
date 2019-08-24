@@ -1,6 +1,6 @@
 USB auto keyer is intended to work in two different [input modes](https://github.com/dilshan/usb-morse-keyer/wiki/USB-Morse-keyer-main-menu#input-mode). In standalone mode, auto keyer gets inputs from attached Morse key. In "host terminal" mode it captures inputs from a USB port. This section of the documentation describes how to configure the host terminal to work with USB auto keyer.
 
-Before configuring the PC or host terminal, make sure auto keyer is configured for "host terminal" based inputs and properly attached to the terminal. 
+Before configuring the PC or host terminal, make sure auto keyer is configured for "[host terminal](https://github.com/dilshan/usb-morse-keyer/wiki/USB-Morse-keyer-main-menu#input-mode)" based inputs and properly attached to the terminal. 
 
 # Configuring Debian Linux based systems
 
