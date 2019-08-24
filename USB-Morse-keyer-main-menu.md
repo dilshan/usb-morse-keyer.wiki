@@ -37,3 +37,11 @@ Use this option to activate or deactivate AF output from auto keyer.
 # Send in loop
 
 This option is used when sending Morse code using a memory manager. If this option is activated, the memory manager transmits Morse code in a continues loop, otherwise, it sends a pre-recorded message only once.
+
+# Keying type
+
+Keying type option represents the method auto keyer is used to send Morse codes. There are 3 keying options are available with current firmware release:
+
+* _Tone_: Send Morse code as an audio signal.
+* _PTT_: Send Morse code using a PTT key.
+* _PTT+Tone_: Send Mose code using a PTT key and audio channel. 
