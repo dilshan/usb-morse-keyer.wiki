@@ -25,3 +25,7 @@ This option is used to specify the type of Morse keyer.
 
 * _Morse key_: Use this option if a straight key is attached to the J1 socket.
 * _Morse paddle_: Use this option if iambic paddle key is used as input keyer. 
+
+# Morse speed
+
+Specify default Morse speed. Once configured, this value is used by the system to capture the Morse inputs and also to release output. Three-speed options are available with current firmware, such as 5 WPM, 10 WPM, and 15 WPM.
