@@ -24,3 +24,9 @@ Before configuring the PC or host terminal, make sure auto keyer is configured f
 5. After configuring above settings close "Serial port setup" options by pressing the Enter key.
 6. Select "Save setup as dfl" option and press Enter key.
 7. Now close the setup window, and Minicom is now ready to transfer data to the auto keyer.
+
+# Configuring Windows based systems
+
+1. Open Windows device manager and check CH340 device is available under the "Ports (COM & LPT)". If the device is not properly installed update CH340 device driver with the latest version.
+2. Open PuTTY and select serial session.
+3. Specify the "Serial line" and set "Speed" to 9600 and connect with the device.
