@@ -8,6 +8,7 @@ All the content of this document is licensed under a [_Creative Commons Attribut
 
 * Bill of materials
 * Printed circuit board
+* Schematic
 * Soldering and assembling
 * Building and flash firmware
 * Components of USB Morse keyer PCB
@@ -16,4 +17,5 @@ All the content of this document is licensed under a [_Creative Commons Attribut
    * USB Morse keyer main menu
    * Memory manager
    * USB interface and configuration
+* Issue tracker
 
