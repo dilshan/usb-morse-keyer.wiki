@@ -6,4 +6,4 @@ The system settings menu is layout in the following order:
 
 By turning the "_CONTROL/MODE_" (**SW1**) switch, the user can navigate over the sub-menu options. All sub-menu options are available in the following sequence:
 
-Input mode → Keyer type → Morse speed → Speaker out → Send in loop → Keying type → Exit
+_Input mode_ → _Keyer type_ → _Morse speed_ → _Speaker out_ → _Send in loop_ → _Keying type_ → _Exit_
