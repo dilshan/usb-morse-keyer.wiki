@@ -2,7 +2,7 @@ The "system settings" menu in the USB Morse Keyer is used to change the configur
 
 The system settings menu is layout in the following order:
 
-[[images/usb-auto-morse-keyer-menu3.svg]]
+[[images/usb-auto-morse-keyer-menu.png]]
 
 By turning the "_CONTROL/MODE_" (**SW1**) switch, the user can navigate over the sub-menu options. All sub-menu options are available in the following sequence:
 
