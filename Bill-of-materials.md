@@ -65,7 +65,7 @@ Following additional items are necessary to build and test this system.
 - 8Ω 2W full-range speaker
 - Straight key or Iambic paddle key
 - 1.5m USB AB cable
-- 3.25mm jack 
+- 3.25mm TR jack 
 - 6.35mm TRS jack
 - 5.5mm × 2.1mm DC jack
 - Pair of button caps for _SW2_ and _SW3_
