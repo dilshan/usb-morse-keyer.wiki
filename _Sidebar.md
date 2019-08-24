@@ -1,3 +1,4 @@
+* [Home](https://github.com/dilshan/usb-morse-keyer/wiki)
 * [Bill of materials](https://github.com/dilshan/usb-morse-keyer/wiki/Bill-of-materials)
 * [Printed circuit board](https://github.com/dilshan/usb-morse-keyer/wiki/Printed-circuit-board)
 * [Soldering and assembling](https://github.com/dilshan/usb-morse-keyer/wiki/Soldering-and-assembling)
