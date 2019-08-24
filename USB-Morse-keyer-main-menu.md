@@ -4,4 +4,6 @@ The system settings menu is layout in the following order:
 
 [[images/usb-auto-morse-keyer-menu.svg]]
 
-By turning the "_CONTROL/MODE_" (**SW1**) switch, the user can navigate over the main menu options. All main menu options are available in the following sequence:
+By turning the "_CONTROL/MODE_" (**SW1**) switch, the user can navigate over the sub-menu options. All sub-menu options are available in the following sequence:
+
+Input mode → Keyer type → Morse speed → Speaker out → Send in loop → Keying type → Exit
