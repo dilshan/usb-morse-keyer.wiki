@@ -23,4 +23,4 @@ To open the memory manager press "MEMORY" (**SW3**) button in idle state. Within
 2. Select the appropriate slot by turning the "CONTROL/MODE" (**SW1**) switch. 
 3. Press "CONTROL/MODE" (**SW1**) switch to start playback.
 
-If the looping option is enabled in system settings the playback continues in a loop, otherwise it plays only once. At any given instance user can stop playback by holding "MEMORY" (**SW3**) button for a few seconds.
+If the [looping option](https://github.com/dilshan/usb-morse-keyer/wiki/USB-Morse-keyer-main-menu#send-in-loop) is enabled in system settings the playback continues in a loop, otherwise it plays only once. At any given instance user can stop playback by holding "MEMORY" (**SW3**) button for a few seconds.
