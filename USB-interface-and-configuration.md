@@ -18,6 +18,9 @@ Before configuring the PC or host terminal, make sure auto keyer is configured f
    - **Bps/Par/Bits**: 9600 8N1
    - **Hardware Flow Control**: Yes
    - **Software Flow Control**: No
+
+   [[images/usb-auto-morse-keyer-linux-minicom.jpg]]
+
 5. After configuring above settings close "Serial port setup" options by pressing the Enter key.
 6. Select "Save setup as dfl" option and press Enter key.
 7. Now close the setup window, and Minicom is now ready to transfer data to the auto keyer.
