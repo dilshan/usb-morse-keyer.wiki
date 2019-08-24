@@ -49,7 +49,7 @@ This section contains a list of ICs and transistors used in the USB morse keyer 
 
 | Designator | Component   | Quantity | Description                                    | Product page / Datasheet                                                |
 |------------|-------------|----------|------------------------------------------------|-------------------------------------------------------------------------|
-| Q1, Q2, Q3 | S8050 / J3Y | 3        | Silicon epitaxial planar transistor            | https://www.alldatasheet.com/datasheet-pdf/pdf/950343/HDSEMI/S8050.html |
+| Q1, Q2, Q3 | S8050 / J3Y | 3        | NPN Silicon epitaxial planar transistor            | https://www.alldatasheet.com/datasheet-pdf/pdf/950343/HDSEMI/S8050.html |
 | Q4         | BCP56       | 1        | NPN medium power transistor                    | https://www.onsemi.com/pub/Collateral/BCP56T1-D.PDF                     |
 | U1         | PIC16F886   | 1        | 28-Pin flash-based, 8-bit CMOS microcontroller | http://ww1.microchip.com/downloads/en/DeviceDoc/40001291H.pdf           |
 | U2         | LM324       | 1        | Single supply quad operational amplifier       | https://www.onsemi.com/pub/Collateral/LM324-D.PDF                       |
