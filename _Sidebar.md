@@ -2,7 +2,7 @@
 * [Printed circuit board](https://github.com/dilshan/usb-morse-keyer/wiki/Printed-circuit-board)
 * [Soldering and assembling](https://github.com/dilshan/usb-morse-keyer/wiki/Soldering-and-assembling)
 * [Building and flash firmware](https://github.com/dilshan/usb-morse-keyer/wiki/Building-and-flash-firmware)
-* [Components of USB Morse keyer PCB](https://github.com/dilshan/usb-morse-keyer/wiki/Components-of-USB-Morse-keyer-PCB)
+* [Components of the PCB](https://github.com/dilshan/usb-morse-keyer/wiki/Components-of-USB-Morse-keyer-PCB)
 * [Extended push to talk output](https://github.com/dilshan/usb-morse-keyer/wiki/Extended-push-to-talk-output)
 * [USB Morse keyer main menu](https://github.com/dilshan/usb-morse-keyer/wiki/USB-Morse-keyer-main-menu)
 * [Memory manager](https://github.com/dilshan/usb-morse-keyer/wiki/Memory-manager)
