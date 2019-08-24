@@ -128,9 +128,9 @@
          y="23.931101"
          style="stroke-width:0.26458332">Sub menu option</tspan></text>
     <image
-       y="12.30835"
-       x="39.687496"
-       id="image3456"
+       y="12.043766"
+       x="39.011414"
+       id="image3521"
        xlink:href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEASABIAAD/4RC6RXhpZgAASUkqAAgAAAAPAA8BAgAHAAAAwgAAABABAgAQ
 AAAAygAAABIBAwABAAAAAQAAABoBBQABAAAA2gAAABsBBQABAAAA4gAAACgBAwABAAAAAgAAADEB
 AgANAAAA6gAAADIBAgAUAAAA+AAAABMCAwABAAAAAgAAACACAgACAAAAMAAAACECAgACAAAAMAAA
@@ -506,8 +506,9 @@ cGnJ7qAYA5ghuorqes9YDTPiKjUtNP8Awt7gaDuWG8z1lLr8TNdwtzLcMtVXC6KWP7g9n+BRxLdx
 KZUu4LaYAaOoZCGX3HhNFn8XFtgg17iogf8ABca1MzPEGr9RRrk/hx/BpQ1OSW5XzBaP8JZf9xwX
 Epn+L/gUbJ5JaqiqInZlv+iCpbLaqJstFD/CXFy+h55J/9k=
 "
+       style="image-rendering:optimizeQuality"
        preserveAspectRatio="none"
-       height="14.900983"
-       width="54.239586" />
+       height="15.595537"
+       width="56.767754" />
   </g>
 </svg>
